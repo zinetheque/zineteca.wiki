@@ -8,7 +8,7 @@
 
 ### acervo da mostra grampo
 
-> * ##### catálogo da mostra grampo 2020+1 (2021)
+> * catálogo da mostra grampo 2020+1 (2021)
 >   * publicado digitalmente no [archive em formato e-book](https://archive.org/details/catalogo-mostra-grampo-2021-ebook)
 >   * contém diversos textos interessantes
 >   * quem quiser também pode solicitar uma versão preparada para impressão
